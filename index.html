@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="shortcut icon"
+      href="assets/shopping-bag-icon.png"
+      type="image/x-icon"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attire Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11.1.15/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="libs/fontawesome-6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="libs/boostrap-5.3.3/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-none pe-4 ps-4 pt-2 pb-2 position-sticky top-0 z-3"
+    >
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="fa fa-shopping-bag me-2"></i> ATTIRED</a
+      >
+      <button
+        class="navbar-toggler btn btn-sm"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a
+              class="nav-link text-uppercase active"
+              aria-current="page"
+              href="#"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-uppercase" href="#">Collection</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-uppercase" href="#">Spacials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-uppercase" href="#">Blogs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-uppercase" href="#">Popular</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-uppercase" href="#">About</a>
+          </li>
+        </ul>
+        <div>
+          <button
+            type="button"
+            class="btn btn-none position-relative rounded-circle ps-0"
+          >
+            <i class="fa fa-shopping-cart"></i>
+            <small
+              class="position-absolute top-0 fw-light start-75 translate-middle badge bg-danger"
+            >
+              2
+            </small>
+          </button>
+          <button
+            type="button"
+            class="btn btn-none position-relative rounded-circle me-3"
+          >
+            <i class="fa fa-heart"></i>
+            <small
+              class="position-absolute top-0 fw-light start-75 translate-middle badge bg-danger"
+            >
+              2
+            </small>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img
+            src="assets/banner-1.jpg"
+            alt="Hero Image"
+            class="img-fluid"
+          />
+          <div class="hero-content">
+            <h1 class="fw-bold text-white">The Best Fashion</h1>
+            <p class="text-white">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam
+              quod, voluptates, quae, quos quia quibusdam quas quidem quod
+              quibusdam quas quidem quod quibusdam quas quidem quod quibusdam
+            </p>
+            <button class="btn btn-primary">Shop Now</button>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img
+            src="assets/banner-2.jpg"
+            alt="Hero Image"
+            class="img-fluid"
+          />
+          <div class="hero-content">
+            <h1 class="fw-bold text-white">The Best Fashion</h1>
+            <p class="text-white">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam
+              quod, voluptates, quae, quos quia quibusdam quas quidem quod
+              quibusdam quas quidem quod quibusdam quas quidem quod quibusdam
+            </p>
+            <button class="btn btn-primary">Shop Now</button>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img
+            src="assets/banner-img-1.jpg"
+            alt="Hero Image"
+            class="img-fluid"
+          />
+          <div class="hero-content">
+            <h1 class="fw-bold text-white">The Best Fashion</h1>
+            <p class="text-white">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam
+              quod, voluptates, quae, quos quia quibusdam quas quidem quod
+              quibusdam quas quidem quod quibusdam quas quidem quod quibusdam
+            </p>
+            <button class="btn btn-primary">Shop Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <!-- <div class="swiper-pagination"></div> -->
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.15/swiper-bundle.min.js"></script>
+    <!-- Swiper JS -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+    <script src="libs/fontawesome-6.6.0/js/all.min.js"></script>
+    <script src="libs/boostrap-5.3.3/js/bootstrap.min.js"></script>
+    <script src="libs/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
